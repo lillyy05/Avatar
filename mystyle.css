@@ -1,0 +1,156 @@
+
+
+body {
+    color:pink;
+    text-align: center;
+    margin: 50px;
+    font-family:"Lucida Console", monospace;
+    font-size: 20px;
+    background-size: cover;
+}
+
+
+button {
+    color:white;
+    padding: 8px 22px;
+    border-radius: 6px;
+    background: black;
+    transition: all 0.2s ease;
+    font-size: 17px;
+    font-family: "Lucida Console", monospace;
+}
+
+button.active{
+    transform: scale (0.96);
+}
+
+a:link {
+color:antiquewhite;
+}
+
+a:visited {
+  color:aqua;
+}
+
+a:hover {
+  color: mediumpurple;
+    text-decoration: underline;
+}
+
+<style>
+p
+{
+  margin:0;
+  padding:0;
+  font-size:60px;
+  font-family:cursive,
+}
+#Avatar{
+    color:aqua;
+    text-decoration: underline;
+    font-size: 50px;
+    font-family: "Lucida Console", monospace;
+    background-color: black;
+}  
+
+
+.Headings {
+    font-size: 50px;
+    font-family: "Lucida Console", monospace;
+    color: mediumpurple;
+}
+
+
+h1{
+    text-decoration: underline;
+    color:aqua;
+    font-size: 50px;
+    font-family: "Lucida Console", monospace;
+}
+
+h2 {
+	font-variant: serif
+}
+ hr {
+        position: relative;
+        top: 3x;
+        border: none;
+        height: 3px;
+        background: black;
+        margin-bottom: 3x;
+}
+
+
+.wayofwaterimg {
+    float:left;
+}
+
+.avatarimg {
+    float: right;
+}
+
+
+
+table,td,th {
+    font-family:  "Lucida Console", monospace;
+    font-size: 16.5px;
+    background-color: rgba(0,0,0, 0.5);
+    border: 3px solid black;
+    
+}
+
+samp {
+    display: none;
+}
+
+ footer {
+           background: rgba(0, 0, 0, 0.7);
+           padding: 4px;
+           font-family:  "Lucida Console", monospace;
+           font-size: 17px;
+        }
+
+.links{
+    text-align: left;
+}
+
+.div {
+  border: 15px mediumpurple;
+}
+
+.main{
+    background-color: rgba(0,0,0, 0.5); 
+    font-family:  "Lucida Console", monospace;
+    font-size: 16.5px;
+    color: aqua ;
+}
+.box1releases {
+     width: 70%;
+     max-width: 600px; 
+     margin: 0 auto;
+     padding: 10px;
+    background-color: rgba(0,0,0, 0.5);
+     border: 2px solid aqua;
+}
+
+.releasesfont{
+    font-family:  "Lucida Console", monospace;
+    font-size: 16.5px;
+}
+
+.character1{
+     width: 70%;
+     max-width: 600px; 
+     margin: 0 auto;
+     padding: 10px;
+     background-color: rgba(0,0,0, 0.5);
+     border: 2px solid aqua; 
+   
+}
+
+.characterfont{
+   font-family:  "Lucida Console", monospace;
+   font-size: 16.4px;
+   background-color: black;
+}
+
